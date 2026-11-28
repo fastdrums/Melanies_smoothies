@@ -5,7 +5,7 @@ import requests
 from snowflake.snowpark.functions import col
 
 #new section to displya smoothiefroot nutrition information
-smoothiefroot_repsponse = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon)
+smoothiefroot_repsponse = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon")
 st.text(smoothiefoot_response)
 
 # Write directly to the app
